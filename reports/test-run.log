@@ -1,0 +1,295 @@
+2026-06-05 19:49:55 INFO  [main] com.orangehrm.config.ConfigReader - config.properties loaded successfully.
+2026-06-05 19:49:55 INFO  [main] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2026-06-05 19:49:55 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:49:55 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_001_validLoginRedirectsToDashboard
+2026-06-05 19:49:55 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:49:55 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:49:56 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:49:56 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:49:59 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:50:07 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_001: Valid login test
+2026-06-05 19:50:07 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:07 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_001_validLoginRedirectsToDashboard
+2026-06-05 19:50:07 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:07 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:50:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:08 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_002_invalidCredentialsShowsError
+2026-06-05 19:50:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:08 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:50:08 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:50:08 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:50:09 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:50:16 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_002: Invalid credentials test
+2026-06-05 19:50:16 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: wrongUser
+2026-06-05 19:50:18 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:18 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_002_invalidCredentialsShowsError
+2026-06-05 19:50:18 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:18 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:50:19 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:19 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_003_emptyUsernameShowsValidation
+2026-06-05 19:50:19 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:19 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:50:19 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:50:19 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:50:20 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:50:26 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_003: Empty username validation test
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_003 PASSED — field error: Required
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_003_emptyUsernameShowsValidation
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_004_emptyPasswordShowsValidation
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:28 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:50:28 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:50:28 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:50:29 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:50:35 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_004: Empty password validation test
+2026-06-05 19:50:52 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:52 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_004_emptyPasswordShowsValidation
+2026-06-05 19:50:52 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:52 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:50:52 INFO  [main] com.orangehrm.utils.ExcelUtils - Reading Excel: file=src/test/resources/data/TestData.xlsx, sheet=LoginData
+2026-06-05 19:50:54 INFO  [main] com.orangehrm.utils.ExcelUtils - Read 5 data rows from sheet 'LoginData'
+2026-06-05 19:50:54 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:54 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:50:54 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:50:54 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:50:54 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:50:54 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:50:55 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:50:56 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_005: Data-driven login — user=Admin, expected=PASS
+2026-06-05 19:50:56 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:51:03 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:03 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:03 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:03 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:51:04 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:04 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:04 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:04 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:51:04 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:51:04 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:51:05 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:51:13 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_005: Data-driven login — user=wrongUser, expected=FAIL
+2026-06-05 19:51:13 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: wrongUser
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:16 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:51:16 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:51:16 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:51:17 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:51:25 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_005: Data-driven login — user=Admin, expected=FAIL
+2026-06-05 19:51:25 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:28 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:51:28 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:51:28 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:51:29 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:51:39 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_005: Data-driven login — user=wrongUser, expected=FAIL
+2026-06-05 19:51:39 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: wrongUser
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:42 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:51:42 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:51:42 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:51:43 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:51:50 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_005: Data-driven login — user=, expected=FAIL
+2026-06-05 19:51:50 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: 
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_005_dataDrivenLogin
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_006_loginPageUIElements
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:51:51 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:51:51 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:51:51 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:51:53 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:51:59 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_006: Login page UI verification
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_006 PASSED — all UI elements verified
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_006_loginPageUIElements
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_LGN_007_logoutReturnsToLoginPage
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:02 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:52:02 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:52:02 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:52:03 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:52:10 INFO  [main] com.orangehrm.base.BaseTest - TC_LGN_007: Logout test
+2026-06-05 19:52:10 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:52:10 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:52:12 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:12 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_LGN_007_logoutReturnsToLoginPage
+2026-06-05 19:52:12 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:12 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:52:13 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:13 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_INFO_001_myInfoPageLoadsCorrectly
+2026-06-05 19:52:13 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:13 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:52:13 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:52:13 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:52:14 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:52:15 INFO  [main] com.orangehrm.base.BaseTest - TC_INFO_001: My Info page load verification
+2026-06-05 19:52:15 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:52:15 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:52:24 INFO  [main] com.orangehrm.pages.DashboardPage - Clicking nav menu: My Info
+2026-06-05 19:52:43 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:43 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_INFO_001_myInfoPageLoadsCorrectly
+2026-06-05 19:52:43 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:43 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:52:45 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:45 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_INFO_002_nameFieldsPrePopulated
+2026-06-05 19:52:45 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:52:45 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:52:45 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:52:45 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:52:46 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:52:52 INFO  [main] com.orangehrm.base.BaseTest - TC_INFO_002: Name fields pre-populated verification
+2026-06-05 19:52:52 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:52:52 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:52:54 INFO  [main] com.orangehrm.pages.DashboardPage - Clicking nav menu: My Info
+2026-06-05 19:53:13 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:13 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_INFO_002_nameFieldsPrePopulated
+2026-06-05 19:53:13 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:13 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:53:14 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:14 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_INFO_003_myInfoUrlIsCorrect
+2026-06-05 19:53:14 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:14 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:53:14 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:53:14 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:53:15 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:53:23 INFO  [main] com.orangehrm.base.BaseTest - TC_INFO_003: My Info URL verification
+2026-06-05 19:53:23 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:53:23 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:53:25 INFO  [main] com.orangehrm.pages.DashboardPage - Clicking nav menu: My Info
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_INFO_003_myInfoUrlIsCorrect
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_SRCH_001_dashboardAccessibleAfterLogin
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:29 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:53:29 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:53:29 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:53:30 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:53:39 INFO  [main] com.orangehrm.base.BaseTest - TC_SRCH_001: Dashboard accessible test
+2026-06-05 19:53:39 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:53:39 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_SRCH_001_dashboardAccessibleAfterLogin
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_SRCH_002_navigateToLeaveModule
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:42 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:53:42 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:53:42 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:53:43 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:53:51 INFO  [main] com.orangehrm.base.BaseTest - TC_SRCH_002: Navigate to Leave module test
+2026-06-05 19:53:51 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:53:51 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:53:53 INFO  [main] com.orangehrm.pages.DashboardPage - Clicking nav menu: Leave
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - TC_SRCH_002 PASSED — Leave URL: https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveList
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_SRCH_002_navigateToLeaveModule
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_001_dashboardLoadsWithCorrectHeader
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:53:57 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:53:57 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:53:57 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:53:58 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:54:05 INFO  [main] com.orangehrm.base.BaseTest - TC_DASH_001: Dashboard header verification
+2026-06-05 19:54:05 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:54:05 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_001_dashboardLoadsWithCorrectHeader
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_002_allNavMenuItemsPresent
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:08 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:54:08 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:54:08 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:54:09 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:54:11 INFO  [main] com.orangehrm.base.BaseTest - TC_DASH_002: Navigation menu items verification
+2026-06-05 19:54:11 INFO  [main] com.orangehrm.base.BaseTest - Logging in as admin (test pre-condition)
+2026-06-05 19:54:11 INFO  [main] com.orangehrm.pages.LoginPage - Logging in as: Admin
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_002_allNavMenuItemsPresent
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_003_loggedInUsernameVisible
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:26 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:54:26 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:54:26 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:54:27 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:54:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:57 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_003_loggedInUsernameVisible
+2026-06-05 19:54:57 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:57 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:54:58 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:58 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_004_dashboardWidgetsRendered
+2026-06-05 19:54:58 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:54:58 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:54:58 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:54:58 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:54:59 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_004_dashboardWidgetsRendered
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_005_navigateToAdminModule
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:22 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:55:22 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:55:22 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:55:24 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_005_navigateToAdminModule
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - SETUP  ▶ Test: TC_DASH_006_navigateToMyInfoModule
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:33 INFO  [main] com.orangehrm.driver.DriverManager - Initialising chrome driver | headless=false | thread=1
+2026-06-05 19:55:33 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+2026-06-05 19:55:33 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\HP\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+2026-06-05 19:55:34 INFO  [main] com.orangehrm.driver.DriverManager - Driver initialised successfully.
+2026-06-05 19:55:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:42 INFO  [main] com.orangehrm.base.BaseTest - TEARDOWN ◀ Test: TC_DASH_006_navigateToMyInfoModule
+2026-06-05 19:55:42 INFO  [main] com.orangehrm.base.BaseTest - ──────────────────────────────────────────
+2026-06-05 19:55:42 INFO  [main] com.orangehrm.driver.DriverManager - Quitting driver for thread=1
